@@ -13,6 +13,6 @@
 
 
 ## Building 
-- Open the solution file with Visual Studio.
+- Open the solution file with Visual Studio. (Also the shader path is wrong)
 - Complain to younger me for not knowing cmake.
 
